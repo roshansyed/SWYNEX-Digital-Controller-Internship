@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+case_id,T01,Synthetic identifier
+reset,0,Reset signal; practice value
+enable,0,Enable signal; practice value
+input_a,0,Input A; practice value
+input_b,0,Input B; practice value
+expected_output,0,Expected output; practice value
