@@ -1,49 +1,28 @@
-SWYNEX Digital Controller – Specify Logic
+## Simulation Evidence
 
-Internship
+### Simulation Tool
+- Tool: EDA Playground
+- Simulator: Icarus Verilog 12.0
+- Language: Verilog HDL
 
-SWYNEX VLSI Design Internship
+### Test Results
 
-Project Overview
+| Test Case | Expected Output | Observed Output | Status |
+|---|---|---|---|
+| Normal disabled | 0 | 0 | PASS |
+| Normal enabled | 1 | 1 | PASS |
+| Reset asserted | 0 | 0 | PASS |
+| Missing input A (X) | X | X | PASS* |
+| High-impedance input A (Z) | X | X | PASS* |
 
-This project implements a simple digital controller using Verilog HDL. The logic is based on the supplied synthetic practice dataset.
+### Validation Notes
+- All five simulation cases completed successfully.
+- X indicates an unknown logic value.
+- Z indicates a high-impedance input.
+- The controller does not implement invalid-input detection or rejection.
 
-Inputs
-
-- "reset" – Reset signal (assumed active-high)
-- "enable" – Enables the controller
-- "input_a" – Input A
-- "input_b" – Input B
-
-Output
-
-- "expected_output" – Expected controller output
-
-Logic
-
-The inferred combinational logic is:
-
-"Y = ~reset & enable & input_a & input_b"
-
-The output is 1 only when reset is 0 and all other inputs are 1.
-
-Assumptions
-
-- Reset is assumed active-high.
-- The supplied dataset is synthetic.
-- The dataset suggests combinational logic; clocked behavior is not specified.
-- Missing inputs must be treated as invalid and documented during validation.
-
-Tools
-
-- Verilog HDL
-- GitHub
-- Simulation tool (to be documented after testing)
-
-Validation
-
-Normal input, missing input, and reset constraint tests will be documented with actual observed results.
-
-Limitations
-
-The logic is inferred from the supplied practice dataset and is not a production controller specification.
+### Project Limitations
+- This is a simulated practice project.
+- Clocked behavior is not specified.
+- The synthetic dataset is used for logic verification.
+- This design is not a production controller specification.
