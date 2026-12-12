@@ -16,7 +16,7 @@
 | High-impedance input A (Z) | X | X | PASS* |
 
 ### Validation Notes
-- All five simulation cases completed successfully.
+- Simulation completed successfully.
 - X indicates an unknown logic value.
 - Z indicates a high-impedance input.
 - The controller does not implement invalid-input detection or rejection.
