@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,simulation-log.png
+T02,Missing input (input_b=X),X,X,OBSERVED - NOT REJECTION,simulation-log.png
+T03,Invalid reset (reset=X),X,X,OBSERVED - NOT REJECTION,simulation-log.png
