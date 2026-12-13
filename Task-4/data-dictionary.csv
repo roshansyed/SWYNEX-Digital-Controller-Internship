@@ -1,0 +1,7 @@
+field_name,data_type,description,allowed_values
+case_id,String,Unique synthetic test case identifier,T01-T16
+reset,Bit,Controller reset input,0 or 1
+enable,Bit,Controller enable input,0 or 1
+input_a,Bit,First logic input,0 or 1
+input_b,Bit,Second logic input,0 or 1
+expected_output,Bit,Expected controller output,0 or 1
